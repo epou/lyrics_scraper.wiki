@@ -8,12 +8,10 @@ Aquest projecte ha estat dut a terme de forma individual per l'_Enric Pou_.
 # Fitxers
 ## Codi del projecte
 * **main.py:** Punt d'entrada per interectuar via CLI amb el codi.
-* **src/__init__.py:** Codi d'inicilització del paquet _src_.
 * **src/models.py:** Models usats per als outputs: _Album_, _Artist_, _Song_
 * **src/outputer.py:** Funcions per a generar outputs. Ara mateix només existeix la funció per generar un CSV.
 * **src/searcher.py:** Funcions per a facilitar la busqueda segons el tipus.
 * **src/utils.py:** Funcions compartides útils (aqui s'inclou la funció per a netejar les lletres de les cancçons).
-* **src/scraper/__init__.py:** Codi d'iniciliatizació del paquet _src/scraper_.
 * **src/scraper/base.py:** Conté les classes abstractes per a generar scrapers de la web azlyrics.
 * **src/scraper/exceptions.py:** Conté la col·lecció d'exepcions pels scrapers.
 * **src/scraper/plain.py:** Conté les classes per fer scraping de les pagines "planes" que retorna azlyrics.
