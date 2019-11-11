@@ -6,6 +6,7 @@ Aquest projecte és el resultat de la primera pràctica de l'assignatura "Tipolo
 Aquest projecte ha estat dut a terme de forma individual per l'_Enric Pou_.
 
 # Fitxers
+## Codi del projecte
 * **main.py:** Punt d'entrada per interectuar via CLI amb el codi.
 * **src/__init__.py:** Codi d'inicilització del paquet _src_.
 * **src/models.py:** Models usats per als outputs: _Album_, _Artist_, _Song_
@@ -22,3 +23,6 @@ Aquest projecte ha estat dut a terme de forma individual per l'_Enric Pou_.
     * _LetterScraper_ permet scraper pagines on apareixen tots els resultats per lletra (exemple: https://www.azlyrics.com/q.html).
 * **src/scraper/requester.py:** Conté la clase Requester amb mètodes per fer requests amb batch i amb pauses adients per evitar esser bloquejat.
 * **src/scraper/search.py:** Conté les clases que permeten scrapejar els resultats de les cerques segons la tipologia:
+## Altres
+* **csv/metallica_lyrics.csv:** Conté el csv resultant de buscar l'artista Metallica.
+* **doc/PRAC1_WebScraping_PouEnric.pdf:** PDF amb les respostes.
